@@ -430,7 +430,7 @@ function main(): void {
     {
       ill: illCrimea,
       head: "Partisans cut power to Russian base in Crimea",
-      body: "Pro-Ukrainian Atesh partisans cut power overnight to the Russian 126th Coastal Defence Brigade base at Perevalne, destroying a transformer.",
+      body: "Pro-Ukrainian Atesh partisans cut power overnight to the Russian 126th Coastal Defence Brigade base at Perevalne.",
       src: "Kyiv Independent \u2014 6 December 2026",
     },
   ];
